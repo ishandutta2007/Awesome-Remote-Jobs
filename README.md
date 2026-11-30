@@ -59,6 +59,7 @@ Here are some of the most reliable and active platforms to find remote-friendly 
 * 🔎 **[Otta](https://otta.com/)**: A highly personalized job search platform tailored for modern tech roles.
 * 🚀 **[Remote OK](https://remoteok.com/)**: One of the most popular remote job boards for developers, designers, and tech talent.
 * 📋 **[Remote.co](https://remote.co/remote-jobs/)**: Hand-curated list of remote jobs and distributed team resources.
+* ✨ **[Remote1st](https://www.remote1stjobs.com/)**: Remote jobs across the USA, UK, Canada, Europe and Australia, with a hire-from country check on every listing.
 * 🛸 **[RemoteRocketship](https://www.remoterocketship.com/)**: Automatically aggregates thousands of remote jobs directly from company career sites.
 * 💡 **[Remotive](https://remotive.com/)**: Hand-screened remote tech, design, sales, and product jobs.
 * 🤖 **[RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs)**: Remote robot-training work (teleoperation, demonstration recording, at-home video capture) from robotics employers, with posted pay.
