@@ -51,6 +51,7 @@ Here are some of the most reliable and active platforms to find remote-friendly 
 
 * 🎯 **[Dynamite Jobs](https://dynamitejobs.com/)**: Handpicked, vetted remote positions across engineering, product, marketing, and operations.
 * 🛡️ **[FlexJobs](https://www.flexjobs.com/)**: A subscription-based service that pre-screens remote and flexible jobs.
+* 🌱 **[Green Jobs HQ](https://greenjobshq.com/)**: Live climate, clean-energy and sustainability jobs worldwide, with remote, sector and salary filters. Free, no account.
 * 🤝 **[Hired](https://hired.com/)**: Companies apply to you for tech and engineering roles.
 * ☕ **[Jobspresso](https://jobspresso.co/)**: Expertly curated remote careers in tech, marketing, customer support, and more.
 * ⚡ **[JS Remotely](https://jsremotely.com/)**: Remote JavaScript, TypeScript, React, Node.js, and frontend/fullstack developer jobs.
