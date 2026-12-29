@@ -51,12 +51,11 @@ Here are some of the most reliable and active platforms to find remote-friendly 
 
 * 🎯 **[Dynamite Jobs](https://dynamitejobs.com/)**: Handpicked, vetted remote positions across engineering, product, marketing, and operations.
 * 🛡️ **[FlexJobs](https://www.flexjobs.com/)**: A subscription-based service that pre-screens remote and flexible jobs.
-* 🤝 **[Hired](https://hired.com/)**: Companies apply to you for tech and engineering roles.
 * ☕ **[Jobspresso](https://jobspresso.co/)**: Expertly curated remote careers in tech, marketing, customer support, and more.
 * ⚡ **[JS Remotely](https://jsremotely.com/)**: Remote JavaScript, TypeScript, React, Node.js, and frontend/fullstack developer jobs.
 * 💼 **[LinkedIn](https://www.linkedin.com/jobs/remote-jobs/)**: Use the "Remote" filter to find verified opportunities globally.
 * 🗺️ **[Nodesk](https://nodesk.co/remote-jobs/)**: A curated collection of remote jobs, digital nomad resources, and remote company profiles.
-* 🔎 **[Otta](https://otta.com/)**: A highly personalized job search platform tailored for modern tech roles.
+* 🔎 **[Welcome to the Jungle (formerly Otta)](https://www.welcometothejungle.com/en/jobs)**: Search jobs by location, remote policy, contract type and salary.
 * 🚀 **[Remote OK](https://remoteok.com/)**: One of the most popular remote job boards for developers, designers, and tech talent.
 * 📋 **[Remote.co](https://remote.co/remote-jobs/)**: Hand-curated list of remote jobs and distributed team resources.
 * 🛸 **[RemoteRocketship](https://www.remoterocketship.com/)**: Automatically aggregates thousands of remote jobs directly from company career sites.
@@ -92,7 +91,7 @@ Here are some of the most reliable and active platforms to find remote-friendly 
 
 This list is maintained by the open-source community, and we warmly welcome contributions! If you know of a remote-friendly company or job platform that isn't on our list, please consider adding it.
 
-To contribute, please read our [**Contributing Guide**](.github/CONTRIBUTING.md) for instructions on how to add new companies or update existing information.
+To suggest a job platform, check the list for an existing entry and follow the format of the surrounding links when you open a pull request.
 
 ---
 
