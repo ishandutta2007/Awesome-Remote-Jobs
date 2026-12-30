@@ -60,6 +60,7 @@ Here are some of the most reliable and active platforms to find remote-friendly 
 * 🚀 **[Remote OK](https://remoteok.com/)**: One of the most popular remote job boards for developers, designers, and tech talent.
 * 📋 **[Remote.co](https://remote.co/remote-jobs/)**: Hand-curated list of remote jobs and distributed team resources.
 * 🛸 **[RemoteRocketship](https://www.remoterocketship.com/)**: Automatically aggregates thousands of remote jobs directly from company career sites.
+* 🌍 **[Remotely Scaled](https://remotelyscaled.com/)**: Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
 * 💡 **[Remotive](https://remotive.com/)**: Hand-screened remote tech, design, sales, and product jobs.
 * 🤖 **[RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs)**: Remote robot-training work (teleoperation, demonstration recording, at-home video capture) from robotics employers, with posted pay.
 * 🌎 **[We Work Remotely](https://weworkremotely.com/)**: The largest remote work community in the world.
